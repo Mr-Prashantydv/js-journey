@@ -1,16 +1,25 @@
 # JS Journey 🚀 — Learn JavaScript from Zero to Master
 
-An interactive, step-by-step JavaScript course that runs entirely in your browser.
-**96 lessons in 18 modules**, from "what is code?" to closures, async/await, the DOM,
-design patterns, real projects and interview-style challenges.
+### 👉 [Start learning now: mr-prashantydv.github.io/js-journey](https://mr-prashantydv.github.io/js-journey/)
+
+JS Journey is a free learning platform I created so that anyone can learn JavaScript **and
+actually enjoy it**. There are no boring walls of text. You learn one small step at a time,
+run real code right on the page, answer quick questions, solve challenges, and earn XP as you
+level up from 🌱 Newbie to 👑 JavaScript Master.
+
+It takes you from "what is code?" all the way to closures, async/await, the DOM, design
+patterns, real projects and interview-style challenges: **96 lessons in 18 modules**, written
+so that a complete beginner can follow every step.
 
 ## ▶ How to start
 
-**Double-click `index.html`.** That's it — no installs, no accounts, no internet required
-(except for the few lessons that fetch live data from the web).
+- **Online (easiest):** open **[mr-prashantydv.github.io/js-journey](https://mr-prashantydv.github.io/js-journey/)**
+  on any computer or phone. No installs, no sign-up.
+- **Offline:** download this repo and double-click `index.html`. Internet is only needed for
+  the few lessons that fetch live data from the web.
 
-> Tip: use a modern browser (Chrome, Edge, Firefox, Safari). Your progress is saved
-> automatically in that browser.
+> Your progress is saved automatically in your browser. The website and a downloaded copy keep
+> separate progress; use ⚙️ Settings → export/import to move it between them.
 
 ## ✨ What's inside
 
@@ -90,4 +99,4 @@ js-journey/
 └── tools/                ← build.py (builder/checker), headless runner, check page
 ```
 
-Happy coding! 💛
+Made with 💛 by [Mr-Prashantydv](https://github.com/Mr-Prashantydv). Happy coding!
