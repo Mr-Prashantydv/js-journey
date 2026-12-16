@@ -1,0 +1,34 @@
+<!DOCTYPE html>
+<html lang="en">
+<head>
+  <meta charset="utf-8">
+  <meta name="viewport" content="width=device-width, initial-scale=1">
+  <title>JS Journey — Learn JavaScript from zero to master</title>
+  <meta name="description" content="An interactive, step-by-step JavaScript course: live code, quizzes and auto-graded challenges, from absolute zero to advanced.">
+  <link rel="icon" href="data:image/svg+xml,%3Csvg xmlns='http://www.w3.org/2000/svg' viewBox='0 0 64 64'%3E%3Crect width='64' height='64' rx='14' fill='%23f7c948'/%3E%3Ctext x='56' y='54' text-anchor='end' font-family='Arial,sans-serif' font-weight='900' font-size='30' fill='%231a1a1a'%3EJS%3C/text%3E%3C/svg%3E">
+  <link rel="preconnect" href="https://fonts.googleapis.com">
+  <link rel="preconnect" href="https://fonts.gstatic.com" crossorigin>
+  <link rel="stylesheet" href="https://fonts.googleapis.com/css2?family=Inter:wght@400;500;600;700;800;900&family=JetBrains+Mono:wght@400;500;700&display=swap">
+  <link rel="stylesheet" href="app/css/styles.css">
+  <script>
+    // Apply the saved theme before the page paints (avoids a white flash in dark mode).
+    try {
+      document.documentElement.setAttribute('data-theme', localStorage.getItem('jsj:theme') ||
+        (window.matchMedia && matchMedia('(prefers-color-scheme: dark)').matches ? 'dark' : 'light'));
+      document.documentElement.setAttribute('data-fs', localStorage.getItem('jsj:fs') || 'normal');
+    } catch (e) {}
+  </script>
+</head>
+<body>
+  <div id="app"></div>
+  <noscript>
+    <p style="padding:40px;font-family:sans-serif">JS Journey needs JavaScript turned on — which is fitting, since that's what you're here to learn! 😄</p>
+  </noscript>
+  <script src="app/js/course-data.js"></script>
+  <script src="app/js/runtime.js"></script>
+  <script src="app/js/runner.js"></script>
+  <script src="app/js/highlight.js"></script>
+  <script src="app/js/editor.js"></script>
+  <script src="app/js/app.js"></script>
+</body>
+</html>

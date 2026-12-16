@@ -1,0 +1,6 @@
+{
+  "title": "Functions Deep Dive",
+  "description": "Hoisting, closures, higher-order functions, recursion and the famous `this` keyword.",
+  "icon": "🧠",
+  "level": "Intermediate"
+}

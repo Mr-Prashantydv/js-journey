@@ -1,0 +1,6 @@
+{
+  "title": "Asynchronous JavaScript",
+  "description": "Timers, callbacks, promises, async/await, fetching data from the internet and the event loop.",
+  "icon": "⏳",
+  "level": "Intermediate"
+}
